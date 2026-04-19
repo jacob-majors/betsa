@@ -1,0 +1,24 @@
+# dependencies
+/node_modules
+
+# next
+/.next
+/out
+
+# local env
+.env*.local
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# macOS
+.DS_Store
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# clerk configuration (can include secrets)
+/.clerk/
